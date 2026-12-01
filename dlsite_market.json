@@ -210,7 +210,11 @@
     },
     {
       "month": "2026-11",
-      "works": 4376
+      "works": 4457
+    },
+    {
+      "month": "2026-12",
+      "works": 56
     }
   ],
   "new_circles_by_month": [
@@ -424,7 +428,11 @@
     },
     {
       "month": "2026-11",
-      "circles": 852
+      "circles": 877
+    },
+    {
+      "month": "2026-12",
+      "circles": 13
     }
   ],
   "cap_by_month": [
@@ -1179,18 +1187,31 @@
     },
     {
       "month": "2026-11",
-      "circles_active": 2599,
+      "circles_active": 2631,
       "max": 6,
       "p95": 3.0,
       "p99": 4.0,
-      "over3_ratio": 1.54,
+      "over3_ratio": 1.67,
       "dist": {
-        "1": 1440,
-        "2": 596,
-        "3": 523,
-        "4": 30,
+        "1": 1447,
+        "2": 603,
+        "3": 537,
+        "4": 33,
         "5": 5,
-        "6": 5
+        "6": 6
+      }
+    },
+    {
+      "month": "2026-12",
+      "circles_active": 48,
+      "max": 3,
+      "p95": 2.0,
+      "p99": 3.0,
+      "over3_ratio": 0.0,
+      "dist": {
+        "1": 42,
+        "2": 4,
+        "3": 2
       }
     }
   ],
@@ -1641,36 +1662,45 @@
       "n": 3063,
       "median": 23.0,
       "p75": 60.0,
-      "p90": 139.0,
-      "p99": 569.3,
-      "hit_ratio": 14.89
+      "p90": 140.0,
+      "p99": 572.3,
+      "hit_ratio": 14.95
     },
     {
       "month": "2026-09",
       "n": 3190,
       "median": 20.0,
       "p75": 48.0,
-      "p90": 119.1,
-      "p99": 502.8,
-      "hit_ratio": 11.85
+      "p90": 120.0,
+      "p99": 506.9,
+      "hit_ratio": 11.91
     },
     {
       "month": "2026-10",
       "n": 3399,
       "median": 14.0,
-      "p75": 35.0,
-      "p90": 82.0,
+      "p75": 35.5,
+      "p90": 83.0,
       "p99": 454.0,
-      "hit_ratio": 7.91
+      "hit_ratio": 7.94
     },
     {
       "month": "2026-11",
-      "n": 4376,
+      "n": 4457,
       "median": 6.0,
-      "p75": 16.0,
-      "p90": 38.0,
-      "p99": 221.2,
-      "hit_ratio": 3.24
+      "p75": 17.0,
+      "p90": 40.0,
+      "p99": 229.8,
+      "hit_ratio": 3.3
+    },
+    {
+      "month": "2026-12",
+      "n": 56,
+      "median": 0.0,
+      "p75": 1.0,
+      "p90": 2.0,
+      "p99": 15.6,
+      "hit_ratio": 0.0
     }
   ],
   "batting_by_month": [
@@ -1971,14 +2001,14 @@
     {
       "month": "2026-08",
       "new_circles": 432,
-      "hits": 51,
-      "batting_avg": 11.81
+      "hits": 52,
+      "batting_avg": 12.04
     },
     {
       "month": "2026-09",
       "new_circles": 502,
-      "hits": 50,
-      "batting_avg": 9.96
+      "hits": 51,
+      "batting_avg": 10.16
     },
     {
       "month": "2026-10",
@@ -1988,15 +2018,21 @@
     },
     {
       "month": "2026-11",
-      "new_circles": 852,
+      "new_circles": 877,
       "hits": 22,
-      "batting_avg": 2.58
+      "batting_avg": 2.51
+    },
+    {
+      "month": "2026-12",
+      "new_circles": 13,
+      "hits": 0,
+      "batting_avg": 0.0
     }
   ],
   "summary": {
-    "total_works": 53183,
-    "total_circles": 9343,
+    "total_works": 53320,
+    "total_circles": 9381,
     "hit_threshold": 100,
-    "works_per_circle": 5.69
+    "works_per_circle": 5.68
   }
 }
