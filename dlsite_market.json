@@ -214,7 +214,7 @@
     },
     {
       "month": "2026-12",
-      "works": 389
+      "works": 487
     }
   ],
   "new_circles_by_month": [
@@ -432,7 +432,7 @@
     },
     {
       "month": "2026-12",
-      "circles": 73
+      "circles": 80
     }
   ],
   "cap_by_month": [
@@ -1203,15 +1203,15 @@
     },
     {
       "month": "2026-12",
-      "circles_active": 300,
+      "circles_active": 368,
       "max": 3,
       "p95": 3.0,
       "p99": 3.0,
       "over3_ratio": 0.0,
       "dist": {
-        "1": 243,
-        "2": 25,
-        "3": 32
+        "1": 293,
+        "2": 31,
+        "3": 44
       }
     }
   ],
@@ -1662,45 +1662,45 @@
       "n": 3063,
       "median": 23.0,
       "p75": 60.0,
-      "p90": 140.0,
-      "p99": 574.6,
-      "hit_ratio": 15.25
+      "p90": 140.8,
+      "p99": 576.3,
+      "hit_ratio": 15.31
     },
     {
       "month": "2026-09",
       "n": 3190,
       "median": 20.0,
       "p75": 49.0,
-      "p90": 120.1,
-      "p99": 513.9,
-      "hit_ratio": 11.97
+      "p90": 122.0,
+      "p99": 515.9,
+      "hit_ratio": 12.04
     },
     {
       "month": "2026-10",
       "n": 3399,
-      "median": 14.0,
+      "median": 15.0,
       "p75": 36.0,
-      "p90": 84.0,
+      "p90": 85.0,
       "p99": 455.1,
-      "hit_ratio": 8.09
+      "hit_ratio": 8.15
     },
     {
       "month": "2026-11",
       "n": 4457,
       "median": 7.0,
-      "p75": 18.0,
-      "p90": 44.0,
-      "p99": 248.5,
-      "hit_ratio": 3.52
+      "p75": 19.0,
+      "p90": 45.0,
+      "p99": 254.8,
+      "hit_ratio": 3.72
     },
     {
       "month": "2026-12",
-      "n": 389,
-      "median": 1.0,
-      "p75": 5.0,
-      "p90": 9.0,
-      "p99": 28.2,
-      "hit_ratio": 0.26
+      "n": 487,
+      "median": 2.0,
+      "p75": 6.0,
+      "p90": 14.0,
+      "p99": 58.1,
+      "hit_ratio": 0.41
     }
   ],
   "batting_by_month": [
@@ -2013,26 +2013,26 @@
     {
       "month": "2026-10",
       "new_circles": 506,
-      "hits": 38,
-      "batting_avg": 7.51
+      "hits": 39,
+      "batting_avg": 7.71
     },
     {
       "month": "2026-11",
       "new_circles": 877,
-      "hits": 24,
-      "batting_avg": 2.74
+      "hits": 25,
+      "batting_avg": 2.85
     },
     {
       "month": "2026-12",
-      "new_circles": 73,
-      "hits": 0,
-      "batting_avg": 0.0
+      "new_circles": 80,
+      "hits": 1,
+      "batting_avg": 1.25
     }
   ],
   "summary": {
-    "total_works": 53653,
-    "total_circles": 9441,
+    "total_works": 53751,
+    "total_circles": 9448,
     "hit_threshold": 100,
-    "works_per_circle": 5.68
+    "works_per_circle": 5.69
   }
 }
