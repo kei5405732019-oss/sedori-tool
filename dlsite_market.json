@@ -214,7 +214,7 @@
     },
     {
       "month": "2026-12",
-      "works": 487
+      "works": 707
     }
   ],
   "new_circles_by_month": [
@@ -432,7 +432,7 @@
     },
     {
       "month": "2026-12",
-      "circles": 80
+      "circles": 99
     }
   ],
   "cap_by_month": [
@@ -1203,15 +1203,15 @@
     },
     {
       "month": "2026-12",
-      "circles_active": 368,
+      "circles_active": 526,
       "max": 3,
       "p95": 3.0,
       "p99": 3.0,
       "over3_ratio": 0.0,
       "dist": {
-        "1": 293,
-        "2": 31,
-        "3": 44
+        "1": 409,
+        "2": 53,
+        "3": 64
       }
     }
   ],
@@ -1663,44 +1663,44 @@
       "median": 23.0,
       "p75": 60.0,
       "p90": 140.8,
-      "p99": 576.3,
-      "hit_ratio": 15.31
+      "p99": 577.5,
+      "hit_ratio": 15.34
     },
     {
       "month": "2026-09",
       "n": 3190,
       "median": 20.0,
-      "p75": 49.0,
+      "p75": 50.0,
       "p90": 122.0,
-      "p99": 515.9,
+      "p99": 518.7,
       "hit_ratio": 12.04
     },
     {
       "month": "2026-10",
       "n": 3399,
       "median": 15.0,
-      "p75": 36.0,
+      "p75": 37.0,
       "p90": 85.0,
       "p99": 455.1,
-      "hit_ratio": 8.15
+      "hit_ratio": 8.24
     },
     {
       "month": "2026-11",
       "n": 4457,
       "median": 7.0,
       "p75": 19.0,
-      "p90": 45.0,
-      "p99": 254.8,
-      "hit_ratio": 3.72
+      "p90": 47.0,
+      "p99": 260.9,
+      "hit_ratio": 3.84
     },
     {
       "month": "2026-12",
-      "n": 487,
+      "n": 707,
       "median": 2.0,
       "p75": 6.0,
-      "p90": 14.0,
-      "p99": 58.1,
-      "hit_ratio": 0.41
+      "p90": 15.0,
+      "p99": 70.9,
+      "hit_ratio": 0.71
     }
   ],
   "batting_by_month": [
@@ -2024,15 +2024,15 @@
     },
     {
       "month": "2026-12",
-      "new_circles": 80,
+      "new_circles": 99,
       "hits": 1,
-      "batting_avg": 1.25
+      "batting_avg": 1.01
     }
   ],
   "summary": {
-    "total_works": 53751,
-    "total_circles": 9448,
+    "total_works": 53971,
+    "total_circles": 9467,
     "hit_threshold": 100,
-    "works_per_circle": 5.69
+    "works_per_circle": 5.7
   }
 }
